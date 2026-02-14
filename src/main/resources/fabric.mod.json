@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "alpinevisuals",
+  "version": "${version}",
+  "name": "Alpine Visuals",
+  "description": "Ultimate visual mod with glass UI and draggable HUD",
+  "authors": [
+    "Alpine"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.alpine.visuals.client.AlpineVisualsClient"
+    ]
+  },
+  "mixins": [
+    "alpinevisuals.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
