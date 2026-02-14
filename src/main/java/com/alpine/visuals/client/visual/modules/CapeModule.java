@@ -6,7 +6,7 @@ public class CapeModule extends VisualModule {
     public static boolean active = false;
 
     public CapeModule() {
-        super("Cape Anim", "Custom cape animation", Category.PLAYER);
+        super("Cape Anim", "Custom cape effects", Category.PLAYER);
     }
 
     @Override public void onEnable() { active = true; }

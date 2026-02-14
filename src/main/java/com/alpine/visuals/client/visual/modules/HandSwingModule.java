@@ -7,7 +7,7 @@ public class HandSwingModule extends VisualModule {
     public final Setting speed;
 
     public HandSwingModule() {
-        super("Swing Anim", "Custom hand swing speed", Category.RENDER);
+        super("Swing Anim", "Custom swing speed", Category.RENDER);
         speed = addSetting("Speed", 1.0f, 0.1f, 3.0f);
     }
 

@@ -6,7 +6,7 @@ public class FullbrightModule extends VisualModule {
     public static boolean active = false;
 
     public FullbrightModule() {
-        super("Fullbright", "Maximum gamma everywhere", Category.RENDER);
+        super("Fullbright", "Max gamma everywhere", Category.RENDER);
     }
 
     @Override public void onEnable() { active = true; }

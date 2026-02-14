@@ -7,7 +7,7 @@ public class ItemModelModule extends VisualModule {
     public final Setting scale;
 
     public ItemModelModule() {
-        super("Item Model", "Custom held item size", Category.MISC);
+        super("Item Model", "Held item customize", Category.MISC);
         scale = addSetting("Scale", 1.0f, 0.5f, 2.0f);
     }
 

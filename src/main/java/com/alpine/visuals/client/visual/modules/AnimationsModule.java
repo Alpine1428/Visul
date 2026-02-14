@@ -8,7 +8,7 @@ public class AnimationsModule extends VisualModule {
     public final Setting smoothsneak;
 
     public AnimationsModule() {
-        super("Animations", "1.7 swing and smooth sneak", Category.MISC);
+        super("Animations", "1.7 swing + smooth", Category.MISC);
         oldswing = addSetting("Old Swing", true);
         smoothsneak = addSetting("Smooth Sneak", true);
     }

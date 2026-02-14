@@ -6,7 +6,7 @@ public class NoFogModule extends VisualModule {
     public static boolean active = false;
 
     public NoFogModule() {
-        super("No Fog", "Remove all fog rendering", Category.RENDER);
+        super("No Fog", "Remove all fog", Category.RENDER);
     }
 
     @Override public void onEnable() { active = true; }

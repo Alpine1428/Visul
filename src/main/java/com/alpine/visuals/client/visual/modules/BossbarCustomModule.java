@@ -8,7 +8,7 @@ public class BossbarCustomModule extends VisualModule {
     public final Setting minimal;
 
     public BossbarCustomModule() {
-        super("Bossbar+", "Customizable boss bar style", Category.MISC);
+        super("Bossbar+", "Custom boss bar", Category.MISC);
         rainbow = addSetting("Rainbow", false);
         minimal = addSetting("Minimal", true);
     }

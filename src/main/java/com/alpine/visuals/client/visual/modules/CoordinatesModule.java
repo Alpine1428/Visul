@@ -8,7 +8,7 @@ public class CoordinatesModule extends VisualModule {
     public final Setting chunk;
 
     public CoordinatesModule() {
-        super("Coords", "XYZ + nether + chunk coords", Category.HUD);
+        super("Coords", "XYZ + nether + chunk", Category.HUD);
         nether = addSetting("Nether", true);
         chunk = addSetting("Chunk", true);
     }

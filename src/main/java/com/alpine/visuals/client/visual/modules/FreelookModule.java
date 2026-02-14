@@ -6,7 +6,7 @@ public class FreelookModule extends VisualModule {
     public static boolean active = false;
 
     public FreelookModule() {
-        super("Freelook", "Look around without moving (LAlt)", Category.PLAYER);
+        super("Freelook", "Look around freely (LAlt)", Category.PLAYER);
     }
 
     @Override public void onEnable() { active = true; }

@@ -4,12 +4,12 @@ import com.alpine.visuals.client.visual.VisualModule;
 
 public class ScreenEffectsModule extends VisualModule {
     public static boolean active = false;
-    public final Setting vignette;
+    public final Setting vignettestr;
     public final Setting scanlines;
 
     public ScreenEffectsModule() {
-        super("Screen FX", "Vignette and film effects", Category.MISC);
-        vignette = addSetting("Vignette", true);
+        super("Screen FX", "Vignette + film effects", Category.MISC);
+        vignettestr = addSetting("Vignette Str", 0.8f, 0.0f, 2.0f);
         scanlines = addSetting("Scanlines", false);
     }
 

@@ -6,7 +6,7 @@ public class TNTTimerModule extends VisualModule {
     public static boolean active = false;
 
     public TNTTimerModule() {
-        super("TNT Timer", "Show TNT fuse time", Category.MISC);
+        super("TNT Timer", "Show fuse time", Category.MISC);
     }
 
     @Override public void onEnable() { active = true; }

@@ -9,7 +9,7 @@ public class KeystrokesModule extends VisualModule {
     public final Setting rainbow;
 
     public KeystrokesModule() {
-        super("Keystrokes", "WASD + mouse buttons display", Category.HUD);
+        super("Keystrokes", "WASD + mouse", Category.HUD);
         mouse = addSetting("Mouse", true);
         space = addSetting("Space", true);
         rainbow = addSetting("Rainbow", false);

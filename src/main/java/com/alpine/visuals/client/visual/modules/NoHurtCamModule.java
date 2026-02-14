@@ -6,7 +6,7 @@ public class NoHurtCamModule extends VisualModule {
     public static boolean active = false;
 
     public NoHurtCamModule() {
-        super("No Hurt Cam", "Remove damage screen shake", Category.PLAYER);
+        super("No Hurt Cam", "Remove damage shake", Category.PLAYER);
     }
 
     @Override public void onEnable() { active = true; }

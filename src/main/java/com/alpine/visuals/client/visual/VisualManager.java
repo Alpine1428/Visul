@@ -8,8 +8,8 @@ import java.util.stream.Collectors;
 
 public class VisualManager {
     private final List<VisualModule> modules = new ArrayList<>();
-
     public VisualManager() {
+        // RENDER 12
         modules.add(new FullbrightModule());
         modules.add(new CustomCrosshairModule());
         modules.add(new NoFogModule());
@@ -20,7 +20,9 @@ public class VisualManager {
         modules.add(new HandSwingModule());
         modules.add(new ItemPhysicsModule());
         modules.add(new ChamsModule());
-
+        modules.add(new StorageESPModule());
+        modules.add(new HitColorModule());
+        // HUD 16
         modules.add(new HudInfoModule());
         modules.add(new ArmorHudModule());
         modules.add(new CoordinatesModule());
@@ -33,7 +35,11 @@ public class VisualManager {
         modules.add(new TargetHudModule());
         modules.add(new SessionInfoModule());
         modules.add(new MemoryBarModule());
-
+        modules.add(new PacketCounterModule());
+        modules.add(new ReachDisplayModule());
+        modules.add(new ServerInfoModule());
+        modules.add(new ToggleListModule());
+        // WORLD 10
         modules.add(new ChunkBordersModule());
         modules.add(new TimeChangerModule());
         modules.add(new ParticleTrailModule());
@@ -42,7 +48,9 @@ public class VisualManager {
         modules.add(new AmbientParticlesModule());
         modules.add(new WaypointsModule());
         modules.add(new BetterWeatherModule());
-
+        modules.add(new StarFieldModule());
+        modules.add(new FogColorModule());
+        // PLAYER 9
         modules.add(new ZoomModule());
         modules.add(new FreelookModule());
         modules.add(new NoBobModule());
@@ -50,7 +58,9 @@ public class VisualManager {
         modules.add(new SpinBotVisualModule());
         modules.add(new CapeModule());
         modules.add(new ViewModel());
-
+        modules.add(new CameraClipModule());
+        modules.add(new SneakAnimModule());
+        // MISC 10
         modules.add(new AnimationsModule());
         modules.add(new ScreenEffectsModule());
         modules.add(new TNTTimerModule());
@@ -58,13 +68,13 @@ public class VisualManager {
         modules.add(new InventoryBlurModule());
         modules.add(new ChatImprovModule());
         modules.add(new BossbarCustomModule());
+        modules.add(new ScoreboardCleanModule());
+        modules.add(new NameProtectModule());
+        modules.add(new ScreenshotModule());
     }
-
     public List<VisualModule> getModules() { return modules; }
     public List<VisualModule> getModulesByCategory(VisualModule.Category c) {
-        return modules.stream().filter(m -> m.getCategory() == c).collect(Collectors.toList());
+        return modules.stream().filter(m->m.getCategory()==c).collect(Collectors.toList());
     }
-    public void tick(MinecraftClient cl) {
-        for (VisualModule m : modules) if (m.isEnabled()) m.onTick(cl);
-    }
+    public void tick(MinecraftClient cl) { for(VisualModule m:modules) if(m.isEnabled()) m.onTick(cl); }
 }

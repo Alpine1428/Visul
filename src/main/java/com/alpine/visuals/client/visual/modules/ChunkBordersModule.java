@@ -7,7 +7,7 @@ public class ChunkBordersModule extends VisualModule {
     public final Setting rainbow;
 
     public ChunkBordersModule() {
-        super("Chunks", "Chunk boundary lines", Category.WORLD);
+        super("Chunks", "Chunk boundaries", Category.WORLD);
         rainbow = addSetting("Rainbow", true);
     }
 

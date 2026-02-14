@@ -1,10 +1,6 @@
-name: Build and Release
-on:
-  push:
-    branches: [main, master]
-  workflow_dispatch:
-permissions:
-  contents: write
+name: Build
+on: [push, workflow_dispatch]
+permissions: { contents: write }
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -16,25 +12,22 @@ jobs:
       with: { gradle-version: '8.8' }
     - run: gradle wrapper --gradle-version 8.8
     - run: chmod +x gradlew && ./gradlew build --no-daemon --stacktrace
+    - run: cp $(find build/libs -name "*.jar" ! -name "*-sources*" ! -name "*-dev*" | head -1) ./AlpineVisuals-4.0.0.jar
     - run: |
-        JAR=$(find build/libs -name "*.jar" ! -name "*-sources*" ! -name "*-dev*" | head -1)
-        cp "$JAR" ./AlpineVisuals-3.0.0.jar
-    - run: |
-        git config user.name "GitHub Actions"
+        git config user.name "Actions"
         git config user.email "actions@github.com"
-        git add -f AlpineVisuals-3.0.0.jar
-        git diff --staged --quiet || git commit -m "Auto-build v3.0.0"
+        git add -f AlpineVisuals-4.0.0.jar
+        git diff --staged --quiet || git commit -m "Build v4.0.0"
         git push || true
     - uses: actions/upload-artifact@v4
       with: { name: AlpineVisuals, path: 'build/libs/*.jar' }
     - uses: softprops/action-gh-release@v2
       with:
-        tag_name: v3.0.0-build${{ github.run_number }}
-        name: Alpine Visuals v3.0.0 Build ${{ github.run_number }}
+        tag_name: v4.0.0-b${{ github.run_number }}
+        name: Alpine Visuals v4.0.0 Build ${{ github.run_number }}
         body: |
-          ## Alpine Visuals v3.0.0 - Glass Edition
-          44 modules | Draggable HUD | Glass morphism UI
-          Press RIGHT SHIFT to open menu
-        files: AlpineVisuals-3.0.0.jar
-      env:
-        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ## Alpine Visuals v4.0.0 - Glass Edition
+          57 modules | Draggable HUD | Glass morphism
+          RSHIFT=menu RCTRL=drag editor
+        files: AlpineVisuals-4.0.0.jar
+      env: { GITHUB_TOKEN: '${{ secrets.GITHUB_TOKEN }}' }

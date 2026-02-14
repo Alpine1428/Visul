@@ -6,7 +6,7 @@ public class BeaconBeamModule extends VisualModule {
     public static boolean active = false;
 
     public BeaconBeamModule() {
-        super("Beacon+", "Rainbow beacon beams", Category.WORLD);
+        super("Beacon+", "Rainbow beacons", Category.WORLD);
     }
 
     @Override public void onEnable() { active = true; }

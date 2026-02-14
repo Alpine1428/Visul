@@ -6,7 +6,7 @@ public class ItemPhysicsModule extends VisualModule {
     public static boolean active = false;
 
     public ItemPhysicsModule() {
-        super("Item Physics", "Items lay flat on ground", Category.RENDER);
+        super("Item Physics", "Items lay flat", Category.RENDER);
     }
 
     @Override public void onEnable() { active = true; }

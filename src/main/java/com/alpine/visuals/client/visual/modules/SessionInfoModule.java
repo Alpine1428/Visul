@@ -6,7 +6,7 @@ public class SessionInfoModule extends VisualModule {
     public static boolean active = false;
 
     public SessionInfoModule() {
-        super("Session", "Play time and session stats", Category.HUD);
+        super("Session", "Playtime + stats", Category.HUD);
     }
 
     @Override public void onEnable() { active = true; }

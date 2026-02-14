@@ -7,7 +7,7 @@ public class BetterWeatherModule extends VisualModule {
     public final Setting density;
 
     public BetterWeatherModule() {
-        super("Weather+", "Enhanced rain and snow particles", Category.WORLD);
+        super("Weather+", "Enhanced weather", Category.WORLD);
         density = addSetting("Density", 2.0f, 0.5f, 5.0f);
     }
 
